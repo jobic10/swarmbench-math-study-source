@@ -1,0 +1,2851 @@
+TITLE: Continued fraction
+
+A continued fraction is a mathematical expression written as a fraction whose denominator contains a sum involving another fraction, which may itself be a simple or a continued fraction. If this iteration (repetitive process) terminates with a simple fraction, the result is a finite continued fraction; if it continues indefinitely, the result is an infinite continued fraction. The special case in which all numerators 
+  
+    
+      
+        {
+        
+          a
+          
+            i
+          
+        
+        }
+      
+    
+    {\displaystyle \{a_{i}\}}
+  
+ (see image) are equal to one, and all denominators 
+  
+    
+      
+        {
+        
+          b
+          
+            i
+          
+        
+        }
+      
+    
+    {\displaystyle \{b_{i}\}}
+  
+ are positive integers, is referred to as a simple (or regular) continued fraction. Any positive rational number can be expressed as a finite simple continued fraction, and any positive irrational number can be expressed as an infinite simple continued fraction. 
+Different areas of mathematics use different terminology and notation for continued fractions. In number theory, the unqualified term continued fraction usually refers to simple continued fractions, whereas the general case is referred to as generalized continued fractions. In complex analysis and numerical analysis, the general case is usually referred to by the unqualified term continued fraction.
+The numerators and denominators of continued fractions can be sequences 
+  
+    
+      
+        {
+        
+          a
+          
+            i
+          
+        
+        }
+        ,
+        {
+        
+          b
+          
+            i
+          
+        
+        }
+      
+    
+    {\displaystyle \{a_{i}\},\{b_{i}\}}
+  
+ of numbers or functions.
+
+
+== Formulation ==
+A continued fraction is an expression of the form
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              
+                
+              
+              
+                
+                  
+                    a
+                    
+                      1
+                    
+                  
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  
+                    b
+                    
+                      1
+                    
+                  
+                  +
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              a
+                              
+                                2
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              b
+                              
+                                2
+                              
+                            
+                            +
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        a
+                                        
+                                          3
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        b
+                                        
+                                          3
+                                        
+                                      
+                                      +
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  a
+                                                  
+                                                    4
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  b
+                                                  
+                                                    4
+                                                  
+                                                
+                                                +
+                                                ⋱
+                                                
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle x=b_{0}+{\cfrac {a_{1}}{b_{1}+{\cfrac {a_{2}}{b_{2}+{\cfrac {a_{3}}{b_{3}+{\cfrac {a_{4}}{b_{4}+\ddots \,}}}}}}}}}
+  
+
+where the an (n > 0) are the partial numerators, the bn are the partial denominators, and the leading term b0 is called the integer part of the continued fraction.
+The successive convergents of the continued fraction are formed by applying the fundamental recurrence formulas:
+
+  
+    
+      
+        
+          
+            
+              
+                
+                  x
+                  
+                    0
+                  
+                
+              
+              
+                
+                =
+                
+                  
+                    
+                      A
+                      
+                        0
+                      
+                    
+                    
+                      B
+                      
+                        0
+                      
+                    
+                  
+                
+                =
+                
+                  b
+                  
+                    0
+                  
+                
+                ,
+              
+            
+            
+              
+                
+                  x
+                  
+                    1
+                  
+                
+              
+              
+                
+                =
+                
+                  
+                    
+                      A
+                      
+                        1
+                      
+                    
+                    
+                      B
+                      
+                        1
+                      
+                    
+                  
+                
+                =
+                
+                  
+                    
+                      
+                        b
+                        
+                          1
+                        
+                      
+                      
+                        b
+                        
+                          0
+                        
+                      
+                      +
+                      
+                        a
+                        
+                          1
+                        
+                      
+                    
+                    
+                      b
+                      
+                        1
+                      
+                    
+                  
+                
+                ,
+              
+            
+            
+              
+                
+                  x
+                  
+                    2
+                  
+                
+              
+              
+                
+                =
+                
+                  
+                    
+                      A
+                      
+                        2
+                      
+                    
+                    
+                      B
+                      
+                        2
+                      
+                    
+                  
+                
+                =
+                
+                  
+                    
+                      
+                        b
+                        
+                          2
+                        
+                      
+                      (
+                      
+                        b
+                        
+                          1
+                        
+                      
+                      
+                        b
+                        
+                          0
+                        
+                      
+                      +
+                      
+                        a
+                        
+                          1
+                        
+                      
+                      )
+                      +
+                      
+                        a
+                        
+                          2
+                        
+                      
+                      
+                        b
+                        
+                          0
+                        
+                      
+                    
+                    
+                      
+                        b
+                        
+                          2
+                        
+                      
+                      
+                        b
+                        
+                          1
+                        
+                      
+                      +
+                      
+                        a
+                        
+                          2
+                        
+                      
+                    
+                  
+                
+                ,
+                 
+                …
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\begin{aligned}x_{0}&={\frac {A_{0}}{B_{0}}}=b_{0},\\x_{1}&={\frac {A_{1}}{B_{1}}}={\frac {b_{1}b_{0}+a_{1}}{b_{1}}},\\x_{2}&={\frac {A_{2}}{B_{2}}}={\frac {b_{2}(b_{1}b_{0}+a_{1})+a_{2}b_{0}}{b_{2}b_{1}+a_{2}}},\ \dots \end{aligned}}}
+  
+
+where An is the numerator and Bn is the denominator, called continuants, of the nth convergent. They are given by the three-term recurrence relation 
+
+  
+    
+      
+        
+          
+            
+              
+                
+                  A
+                  
+                    n
+                  
+                
+              
+              
+                
+                =
+                
+                  b
+                  
+                    n
+                  
+                
+                
+                  A
+                  
+                    n
+                    −
+                    1
+                  
+                
+                +
+                
+                  a
+                  
+                    n
+                  
+                
+                
+                  A
+                  
+                    n
+                    −
+                    2
+                  
+                
+                ,
+              
+            
+            
+              
+                
+                  B
+                  
+                    n
+                  
+                
+              
+              
+                
+                =
+                
+                  b
+                  
+                    n
+                  
+                
+                
+                  B
+                  
+                    n
+                    −
+                    1
+                  
+                
+                +
+                
+                  a
+                  
+                    n
+                  
+                
+                
+                  B
+                  
+                    n
+                    −
+                    2
+                  
+                
+                
+                
+                  for 
+                
+                n
+                ≥
+                1
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\begin{aligned}A_{n}&=b_{n}A_{n-1}+a_{n}A_{n-2},\\B_{n}&=b_{n}B_{n-1}+a_{n}B_{n-2}\qquad {\text{for }}n\geq 1\end{aligned}}}
+  
+
+with initial values
+
+  
+    
+      
+        
+          
+            
+              
+                
+                  A
+                  
+                    −
+                    1
+                  
+                
+              
+              
+                
+                =
+                1
+                ,
+              
+              
+                
+                  A
+                  
+                    0
+                  
+                
+              
+              
+                
+                =
+                
+                  b
+                  
+                    0
+                  
+                
+                ,
+              
+            
+            
+              
+                
+                  B
+                  
+                    −
+                    1
+                  
+                
+              
+              
+                
+                =
+                0
+                ,
+              
+              
+                
+                  B
+                  
+                    0
+                  
+                
+              
+              
+                
+                =
+                1.
+              
+            
+          
+        
+      
+    
+    {\displaystyle {\begin{aligned}A_{-1}&=1,&A_{0}&=b_{0},\\B_{-1}&=0,&B_{0}&=1.\end{aligned}}}
+  
+
+If the sequence of convergents {xn} approaches a limit, the continued fraction is convergent and has a definite value. If the sequence of convergents never approaches a limit, the continued fraction is divergent. It may diverge by oscillation (for example, the odd and even convergents may approach two different limits), or it may produce an infinite number of zero denominators Bn.
+
+
+== History ==
+The story of continued fractions begins with the Euclidean algorithm, a procedure for finding the greatest common divisor of two natural numbers m and n. That algorithm introduced the idea of dividing to extract a new remainder – and then dividing by the new remainder repeatedly.
+Nearly two thousand years passed before Bombelli (1579) devised a technique for approximating the roots of quadratic equations with continued fractions in the mid-sixteenth century. Now the pace of development quickened. Just 24 years later, in 1613, Pietro Cataldi introduced the first formal notation for the generalized continued fraction. Cataldi represented a continued fraction as
+
+  
+    
+      
+        
+          
+            a
+            
+              0
+            
+          
+          ⋅
+        
+        
+        &
+        
+        
+          
+            
+              n
+              
+                1
+              
+            
+            
+              
+                d
+                
+                  1
+                
+              
+              ⋅
+            
+          
+        
+        
+        &
+        
+        
+          
+            
+              n
+              
+                2
+              
+            
+            
+              
+                d
+                
+                  2
+                
+              
+              ⋅
+            
+          
+        
+        
+        &
+        
+        
+          
+            
+              n
+              
+                3
+              
+            
+            
+              d
+              
+                3
+              
+            
+          
+        
+      
+    
+    {\displaystyle {a_{0}\cdot }\,\&\,{\frac {n_{1}}{d_{1}\cdot }}\,\&\,{\frac {n_{2}}{d_{2}\cdot }}\,\&\,{\frac {n_{3}}{d_{3}}}}
+  
+
+with the dots indicating where the next fraction goes, and each & representing a modern plus sign.
+Late in the seventeenth century John Wallis introduced the term "continued fraction" into mathematical literature. New techniques for mathematical analysis  (Newton's and Leibniz's calculus) had recently come onto the scene, and a generation of Wallis' contemporaries put the new phrase to use.
+In 1748 Euler published a theorem showing that a particular kind of continued fraction is equivalent to a certain very general infinite series. Euler's continued fraction formula is still the basis of many modern proofs of convergence of continued fractions.
+In 1761, Johann Heinrich Lambert gave the first proof that π is irrational, by using the following continued fraction for tan x:
+
+  
+    
+      
+        tan
+        ⁡
+        (
+        x
+        )
+        =
+        
+          
+            
+              
+                
+              
+              
+                
+                  x
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  1
+                  +
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            −
+                            
+                              x
+                              
+                                2
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            3
+                            +
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      −
+                                      
+                                        x
+                                        
+                                          2
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      5
+                                      +
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                −
+                                                
+                                                  x
+                                                  
+                                                    2
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                7
+                                                +
+                                                
+
+                                                
+                                                ⋱
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle \tan(x)={\cfrac {x}{1+{\cfrac {-x^{2}}{3+{\cfrac {-x^{2}}{5+{\cfrac {-x^{2}}{7+{}\ddots }}}}}}}}}
+  
+
+Continued fractions can also be applied to problems in number theory, and are especially useful in the study of Diophantine equations. In the late eighteenth century Lagrange used continued fractions to construct the general solution of Pell's equation, thus answering a question that had fascinated mathematicians for more than a thousand years. Lagrange's discovery implies that the canonical continued fraction expansion of the square root of every non-square integer is periodic and that, if the period is of length p > 1, it contains a palindromic string of length p − 1.
+In 1813 Gauss derived from complex-valued hypergeometric functions what are now called Gauss's continued fractions. They can be used to express many elementary functions and some more advanced functions (such as the Bessel functions), as continued fractions that are rapidly convergent almost everywhere in the complex plane.
+
+
+== Notation ==
+The long continued fraction expression displayed in the introduction is easy for an unfamiliar reader to interpret. However, it takes up a lot of space and can be difficult to typeset. So mathematicians have devised several alternative notations. One convenient way to express a generalized continued fraction sets each nested fraction on the same line, indicating the nesting by dangling plus signs in the denominators:
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              a
+              
+                1
+              
+            
+            
+              
+                b
+                
+                  1
+                
+              
+              +
+            
+          
+        
+        
+        
+          
+            
+              a
+              
+                2
+              
+            
+            
+              
+                b
+                
+                  2
+                
+              
+              +
+            
+          
+        
+        
+        
+          
+            
+              a
+              
+                3
+              
+            
+            
+              
+                b
+                
+                  3
+                
+              
+              +
+              ⋯
+            
+          
+        
+      
+    
+    {\displaystyle x=b_{0}+{\frac {a_{1}}{b_{1}+}}\,{\frac {a_{2}}{b_{2}+}}\,{\frac {a_{3}}{b_{3}+\cdots }}}
+  
+
+Sometimes the plus signs are typeset to vertically align with the denominators but not under the fraction bars:
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              a
+              
+                1
+              
+            
+            
+              b
+              
+                1
+              
+            
+          
+        
+        
+          
+            
+
+            
+            +
+          
+        
+        
+          
+            
+              a
+              
+                2
+              
+            
+            
+              b
+              
+                2
+              
+            
+          
+        
+        
+          
+            
+
+            
+            +
+          
+        
+        
+          
+            
+              a
+              
+                3
+              
+            
+            
+              b
+              
+                3
+              
+            
+          
+        
+        
+          
+            
+
+            
+            
+              
+              
+
+              
+              +
+              ⋯
+            
+          
+        
+      
+    
+    {\displaystyle x=b_{0}+{\frac {a_{1}}{b_{1}}}{{} \atop +}{\frac {a_{2}}{b_{2}}}{{} \atop +}{\frac {a_{3}}{b_{3}}}{{} \atop \!{}+\cdots }}
+  
+
+Pringsheim wrote a generalized continued fraction this way:
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+
+            
+            
+              
+                
+                  |
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              a
+              
+                1
+              
+            
+            
+              
+              
+                b
+                
+                  1
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              
+              
+                
+                  |
+                
+              
+            
+            
+
+            
+          
+        
+        +
+        
+          
+            
+
+            
+            
+              
+                
+                  |
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              a
+              
+                2
+              
+            
+            
+              
+              
+                b
+                
+                  2
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              
+              
+                
+                  |
+                
+              
+            
+            
+
+            
+          
+        
+        +
+        
+          
+            
+
+            
+            
+              
+                
+                  |
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              a
+              
+                3
+              
+            
+            
+              
+              
+                b
+                
+                  3
+                
+              
+              
+            
+          
+        
+        
+        
+          
+            
+              
+              
+                
+                  |
+                
+              
+            
+            
+
+            
+          
+        
+        +
+        ⋯
+      
+    
+    {\displaystyle x=b_{0}+{{} \atop {{\big |}\!}}\!{\frac {a_{1}}{\,b_{1}\,}}\!{{\!{\big |}} \atop {}}+{{} \atop {{\big |}\!}}\!{\frac {a_{2}}{\,b_{2}\,}}\!{{\!{\big |}} \atop {}}+{{} \atop {{\big |}\!}}\!{\frac {a_{3}}{\,b_{3}\,}}\!{{\!{\big |}} \atop {}}+\cdots }
+  
+
+Carl Friedrich Gauss evoked the more familiar infinite product ∏ when he devised this notation:
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+        .
+      
+    
+    {\displaystyle x=b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}.}
+  
+
+Here, the "K" stands for Kettenbruch, the German word for "continued fraction". This is probably the most compact and convenient way to express continued fractions; however, it is not widely used by English typesetters. (Usually the K should be the same size as ∑ used for a sum or ∏ used for a product, but within this article K appears much smaller than those due to technical limitations.)
+
+
+== Some elementary considerations ==
+Here are some elementary results that are of fundamental importance in the further development of the analytic theory of continued fractions.
+
+
+=== Partial numerators and denominators ===
+If one of the partial numerators an+1 is zero, the infinite continued fraction
+
+  
+    
+      
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+      
+    
+    {\displaystyle b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}}
+  
+
+is really just a finite continued fraction with n fractional terms, and therefore a rational function of a1 to an and b0 to bn+1. Such an object is of little interest from the point of view adopted in mathematical analysis, so it is usually assumed that all ai ≠ 0. There is no need to place this restriction on the partial denominators bi.
+
+
+=== The determinant formula ===
+When the nth convergent of a continued fraction
+
+  
+    
+      
+        
+          x
+          
+            n
+          
+        
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              n
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+      
+    
+    {\displaystyle x_{n}=b_{0}+{\underset {i=1}{\overset {n}{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}}
+  
+
+is expressed as a simple fraction xn = ⁠An/Bn⁠ we can use the determinant formula
+
+to relate the numerators and denominators of successive convergents xn and xn − 1 to one another. 
+The proof for this can be easily seen by induction.
+
+
+=== The equivalence transformation ===
+If {ci} = {c1, c2, c3, ...} is any infinite sequence of non-zero complex numbers we can prove, by induction, that
+
+  
+    
+      
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              
+                
+              
+              
+                
+                  
+                    a
+                    
+                      1
+                    
+                  
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  
+                    b
+                    
+                      1
+                    
+                  
+                  +
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              a
+                              
+                                2
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              b
+                              
+                                2
+                              
+                            
+                            +
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        a
+                                        
+                                          3
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        b
+                                        
+                                          3
+                                        
+                                      
+                                      +
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  a
+                                                  
+                                                    4
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  b
+                                                  
+                                                    4
+                                                  
+                                                
+                                                +
+                                                ⋱
+                                                
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              
+                
+              
+              
+                
+                  
+                    c
+                    
+                      1
+                    
+                  
+                  
+                    a
+                    
+                      1
+                    
+                  
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  
+                    c
+                    
+                      1
+                    
+                  
+                  
+                    b
+                    
+                      1
+                    
+                  
+                  +
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              c
+                              
+                                1
+                              
+                            
+                            
+                              c
+                              
+                                2
+                              
+                            
+                            
+                              a
+                              
+                                2
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              c
+                              
+                                2
+                              
+                            
+                            
+                              b
+                              
+                                2
+                              
+                            
+                            +
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        c
+                                        
+                                          2
+                                        
+                                      
+                                      
+                                        c
+                                        
+                                          3
+                                        
+                                      
+                                      
+                                        a
+                                        
+                                          3
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        c
+                                        
+                                          3
+                                        
+                                      
+                                      
+                                        b
+                                        
+                                          3
+                                        
+                                      
+                                      +
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  c
+                                                  
+                                                    3
+                                                  
+                                                
+                                                
+                                                  c
+                                                  
+                                                    4
+                                                  
+                                                
+                                                
+                                                  a
+                                                  
+                                                    4
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  c
+                                                  
+                                                    4
+                                                  
+                                                
+                                                
+                                                  b
+                                                  
+                                                    4
+                                                  
+                                                
+                                                +
+                                                ⋱
+                                                
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle b_{0}+{\cfrac {a_{1}}{b_{1}+{\cfrac {a_{2}}{b_{2}+{\cfrac {a_{3}}{b_{3}+{\cfrac {a_{4}}{b_{4}+\ddots \,}}}}}}}}=b_{0}+{\cfrac {c_{1}a_{1}}{c_{1}b_{1}+{\cfrac {c_{1}c_{2}a_{2}}{c_{2}b_{2}+{\cfrac {c_{2}c_{3}a_{3}}{c_{3}b_{3}+{\cfrac {c_{3}c_{4}a_{4}}{c_{4}b_{4}+\ddots \,}}}}}}}}}
+  
+
+where equality is understood as equivalence, which is to say that the successive convergents of the continued fraction on the left are exactly the same as the convergents of the fraction on the right.
+The equivalence transformation is perfectly general, but two particular cases deserve special mention. First, if none of the ai are zero, a sequence {ci} can be chosen to make each partial numerator a 1:
+
+  
+    
+      
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            1
+            
+              
+                c
+                
+                  i
+                
+              
+              
+                b
+                
+                  i
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}=b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {1}{c_{i}b_{i}}}}
+  
+
+where c1 = ⁠1/a1⁠, c2 = ⁠a1/a2⁠, c3 = ⁠a2/a1a3⁠, and in general cn+1 = ⁠1/an+1cn⁠.
+Second, if none of the partial denominators bi are zero we can use a similar procedure to choose another sequence {di} to make each partial denominator a 1:
+
+  
+    
+      
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              
+                d
+                
+                  i
+                
+              
+              
+                a
+                
+                  i
+                
+              
+            
+            1
+          
+        
+      
+    
+    {\displaystyle b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}=b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {d_{i}a_{i}}{1}}}
+  
+
+where d1 = ⁠1/b1⁠ and otherwise dn+1 = ⁠1/bnbn+1⁠.
+These two special cases of the equivalence transformation are enormously useful when the general convergence problem is analyzed.
+
+
+=== Notions of convergence ===
+As mentioned in the introduction, the continued fraction
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+      
+    
+    {\displaystyle x=b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}}
+  
+
+converges if the sequence of convergents {xn} tends to a finite limit. This notion of convergence is very natural, but it is sometimes too restrictive. It is therefore useful to introduce the notion of general convergence of a continued fraction. Roughly speaking, this consists in replacing the 
+  
+    
+      
+        
+          K
+          
+            i
+            =
+            n
+          
+          
+            ∞
+          
+        
+        ⁡
+        
+          
+            
+              
+                a
+                
+                  i
+                
+              
+              
+                b
+                
+                  i
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle \operatorname {K} _{i=n}^{\infty }{\tfrac {a_{i}}{b_{i}}}}
+  
+ part of the fraction by wn, instead of by 0, to compute the convergents. The convergents thus obtained are called modified convergents. We say that the continued fraction converges generally if there exists a sequence 
+  
+    
+      
+        {
+        
+          w
+          
+            n
+          
+          
+            ∗
+          
+        
+        }
+      
+    
+    {\displaystyle \{w_{n}^{*}\}}
+  
+ such that the sequence of modified convergents converges for all 
+  
+    
+      
+        {
+        
+          w
+          
+            n
+          
+        
+        }
+      
+    
+    {\displaystyle \{w_{n}\}}
+  
+ sufficiently distinct from 
+  
+    
+      
+        {
+        
+          w
+          
+            n
+          
+          
+            ∗
+          
+        
+        }
+      
+    
+    {\displaystyle \{w_{n}^{*}\}}
+  
+. The sequence 
+  
+    
+      
+        {
+        
+          w
+          
+            n
+          
+          
+            ∗
+          
+        
+        }
+      
+    
+    {\displaystyle \{w_{n}^{*}\}}
+  
+ is then called an exceptional sequence for the continued fraction. See Chapter 2 of Lorentzen & Waadeland (1992) for a rigorous definition.
+There also exists a notion of absolute convergence for continued fractions, which is based on the notion of absolute convergence of a series: a continued fraction is said to be absolutely convergent when the series
+
+  
+    
+      
+        f
+        =
+        
+          ∑
+          
+            n
+          
+        
+        
+          (
+          
+            
+              f
+              
+                n
+              
+            
+            −
+            
+              f
+              
+                n
+                −
+                1
+              
+            
+          
+          )
+        
+        ,
+      
+    
+    {\displaystyle f=\sum _{n}\left(f_{n}-f_{n-1}\right),}
+  
+
+where 
+  
+    
+      
+        
+          f
+          
+            n
+          
+        
+        =
+        
+          K
+          
+            i
+            =
+            1
+          
+          
+            n
+          
+        
+        ⁡
+        
+          
+            
+              
+                a
+                
+                  i
+                
+              
+              
+                b
+                
+                  i
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle f_{n}=\operatorname {K} _{i=1}^{n}{\tfrac {a_{i}}{b_{i}}}}
+  
+ are the convergents of the continued fraction, converges absolutely. The Śleszyński–Pringsheim theorem provides a sufficient condition for absolute convergence.
+Finally, a continued fraction of one or more complex variables is uniformly convergent in an open neighborhood Ω when its convergents converge uniformly on Ω; that is, when for every ε > 0 there exists M such that for all n > M, for all 
+  
+    
+      
+        z
+        ∈
+        Ω
+      
+    
+    {\displaystyle z\in \Omega }
+  
+,
+
+  
+    
+      
+        
+          |
+        
+        f
+        (
+        z
+        )
+        −
+        
+          f
+          
+            n
+          
+        
+        (
+        z
+        )
+        
+          |
+        
+        <
+        ε
+        .
+      
+    
+    {\displaystyle |f(z)-f_{n}(z)|<\varepsilon .}
+  
+
+
+=== Even and odd convergents ===
+It is sometimes necessary to separate a continued fraction into its even and odd parts. For example, if the continued fraction diverges by oscillation between two distinct limit points p and q, then the sequence {x0, x2, x4, ...} must converge to one of these, and {x1, x3, x5, ...} must converge to the other. In such a situation it may be convenient to express the original continued fraction as two different continued fractions, one of them converging to p, and the other converging to q.
+The formulas for the even and odd parts of a continued fraction can be written most compactly if the fraction has already been transformed so that all its partial denominators are unity. Specifically, if
+
+  
+    
+      
+        x
+        =
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            1
+          
+        
+      
+    
+    {\displaystyle x={\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{1}}}
+  
+
+is a continued fraction, then the even part xeven and the odd part xodd are given by
+
+  
+    
+      
+        
+          x
+          
+            even
+          
+        
+        =
+        
+          
+            
+              
+                
+              
+              
+                
+                  
+                    a
+                    
+                      1
+                    
+                  
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  1
+                  +
+                  
+                    a
+                    
+                      2
+                    
+                  
+                  −
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              a
+                              
+                                2
+                              
+                            
+                            
+                              a
+                              
+                                3
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            1
+                            +
+                            
+                              a
+                              
+                                3
+                              
+                            
+                            +
+                            
+                              a
+                              
+                                4
+                              
+                            
+                            −
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        a
+                                        
+                                          4
+                                        
+                                      
+                                      
+                                        a
+                                        
+                                          5
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      1
+                                      +
+                                      
+                                        a
+                                        
+                                          5
+                                        
+                                      
+                                      +
+                                      
+                                        a
+                                        
+                                          6
+                                        
+                                      
+                                      −
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  a
+                                                  
+                                                    6
+                                                  
+                                                
+                                                
+                                                  a
+                                                  
+                                                    7
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                1
+                                                +
+                                                
+                                                  a
+                                                  
+                                                    7
+                                                  
+                                                
+                                                +
+                                                
+                                                  a
+                                                  
+                                                    8
+                                                  
+                                                
+                                                −
+                                                ⋱
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle x_{\text{even}}={\cfrac {a_{1}}{1+a_{2}-{\cfrac {a_{2}a_{3}}{1+a_{3}+a_{4}-{\cfrac {a_{4}a_{5}}{1+a_{5}+a_{6}-{\cfrac {a_{6}a_{7}}{1+a_{7}+a_{8}-\ddots }}}}}}}}}
+  
+
+and
+
+  
+    
+      
+        
+          x
+          
+            odd
+          
+        
+        =
+        
+          a
+          
+            1
+          
+        
+        −
+        
+          
+            
+              
+                
+              
+              
+                
+                  
+                    a
+                    
+                      1
+                    
+                  
+                  
+                    a
+                    
+                      2
+                    
+                  
+                
+              
+            
+            
+              
+                
+              
+              
+                
+                  1
+                  +
+                  
+                    a
+                    
+                      2
+                    
+                  
+                  +
+                  
+                    a
+                    
+                      3
+                    
+                  
+                  −
+                  
+                    
+                      
+                        
+                          
+                        
+                        
+                          
+                            
+                              a
+                              
+                                3
+                              
+                            
+                            
+                              a
+                              
+                                4
+                              
+                            
+                          
+                        
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                            1
+                            +
+                            
+                              a
+                              
+                                4
+                              
+                            
+                            +
+                            
+                              a
+                              
+                                5
+                              
+                            
+                            −
+                            
+                              
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      
+                                        a
+                                        
+                                          5
+                                        
+                                      
+                                      
+                                        a
+                                        
+                                          6
+                                        
+                                      
+                                    
+                                  
+                                
+                                
+                                  
+                                    
+                                  
+                                  
+                                    
+                                      1
+                                      +
+                                      
+                                        a
+                                        
+                                          6
+                                        
+                                      
+                                      +
+                                      
+                                        a
+                                        
+                                          7
+                                        
+                                      
+                                      −
+                                      
+                                        
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                
+                                                  a
+                                                  
+                                                    7
+                                                  
+                                                
+                                                
+                                                  a
+                                                  
+                                                    8
+                                                  
+                                                
+                                              
+                                            
+                                          
+                                          
+                                            
+                                              
+                                            
+                                            
+                                              
+                                                1
+                                                +
+                                                
+                                                  a
+                                                  
+                                                    8
+                                                  
+                                                
+                                                +
+                                                
+                                                  a
+                                                  
+                                                    9
+                                                  
+                                                
+                                                −
+                                                ⋱
+                                              
+                                            
+                                          
+                                        
+                                      
+                                    
+                                  
+                                
+                              
+                            
+                          
+                        
+                      
+                    
+                  
+                
+              
+            
+          
+        
+      
+    
+    {\displaystyle x_{\text{odd}}=a_{1}-{\cfrac {a_{1}a_{2}}{1+a_{2}+a_{3}-{\cfrac {a_{3}a_{4}}{1+a_{4}+a_{5}-{\cfrac {a_{5}a_{6}}{1+a_{6}+a_{7}-{\cfrac {a_{7}a_{8}}{1+a_{8}+a_{9}-\ddots }}}}}}}}}
+  
+
+respectively. More precisely, if the successive convergents of the continued fraction x are {x1, x2, x3, ...}, then the successive convergents of xeven as written above are {x2, x4, x6, ...}, and the successive convergents of xodd are {x1, x3, x5, ...}.
+
+
+=== Conditions for irrationality ===
+If a1, a2,... and b1, b2,... are positive integers with ak ≤ bk for all sufficiently large k, then
+
+  
+    
+      
+        x
+        =
+        
+          b
+          
+            0
+          
+        
+        +
+        
+          
+            
+              K
+              ∞
+            
+            
+              i
+              =
+              1
+            
+          
+        
+        
+          
+            
+              a
+              
+                i
+              
+            
+            
+              b
+              
+                i
+              
+            
+          
+        
+      
+    
+    {\displaystyle x=b_{0}+{\underset {i=1}{\overset {\infty }{\operatorname {K} }}}{\frac {a_{i}}{b_{i}}}}
+  
+
+converges to an irrational limit.
+
+
+=== Fundamental recurrence formulas ===
+The partial numerators and denominators of the fraction's successive convergents are related by the fundamental recurrence formulas:
+
+  
+    
+      
+        
+          
+            
+              
+                
+                  A
+                  
+                    −
+                    1
+                  
+                
+              
+              
+                
+                =
+                1
+              
+              
+                
+                  B
+                  
+                    −
+                    1
+                  
+                
+              
+              
+                
+                =
+                0
+              
+            
+            
+              
+                
+                  A
+                  
+                    0
+                  
+                
+              
+              
+                
+                =
+                
+                  b
+                  
+                    0
+                  
+                
+              
+              
+                
+                  B
+                  
+                    0
+                  
+                
+              
+              
+                
+                =
+                1
+              
+            
+            
+              
+                
+                  A
+                  
+                    n
+                    +
+                    1
+                  
+                
+              
+              
+                
+                =
+                
+                  b
+                  
+                    n
+                    +
+                    1
+                  
+                
+                
+
+[Article truncated for the study-pack source; cover the material above.]
